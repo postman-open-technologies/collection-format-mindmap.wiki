@@ -1,6 +1,4 @@
-Welcome to the collection-format-mindmap wiki!
-
-This Wiki will highlight this project's aim, objectives and goals and how we intend to achieve that with this project.
+_This Wiki will highlight this project's aim, objectives and goals and how we intend to achieve that with this project._
 
 ## What is the collection format?
 The collection format is a lightweight specification for defining API workflows and organizing API requests. It provides you with an intuitive, machine and human-readable format for working with APIs.
