@@ -21,7 +21,7 @@ This was inspired by the [OpenAPI mindmap](https://openapi-map.apihandyman.io/) 
 - Description.
 - If it is a required field or not.
 - Usage. A small code snippet showing how it can be used in a specific part of a collection.
-- If the type of that node is an object, it will be helpful show a table highlighting the fields of that object and whether or not they are required. 
-- Amy other helpful information
+- If the type of that node is an object, it will be helpful to show a table highlighting that object's fields and whether or not they are required. 
+- Any other helpful information
 
-
+This [whimsical diagram](https://whimsical.com/collection-mind-map-6H8Ck1ntSmJqev5uD5pWnp) gives an example of what a very, very basic version of the mind map will look like. Note that the whimsical diagram does not indicate the final structure.
