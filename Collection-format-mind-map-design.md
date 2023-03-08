@@ -1,0 +1,1 @@
+This wiki is created to be the home for discussing the design efforts for the collection format mind map. See https://github.com/postman-open-technologies/gsoc-2023/issues/1
